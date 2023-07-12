@@ -1,0 +1,2 @@
+The official wiki of the official site of JPGT, started just a day after the first release.
+Development first started on the 11th of July 2023 with a simple page with the text, "Hello World!" and a button labled subscribe leading to his linktr.ee.
